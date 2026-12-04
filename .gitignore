@@ -1,0 +1,10 @@
+# python cache
+**/__pycache__
+**/.mypy_cache
+
+# project related files
+test/
+data/output/
+
+# vscode related folders
+**/.vscode
